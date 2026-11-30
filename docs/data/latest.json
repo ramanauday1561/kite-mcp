@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T17:53:03.132950+05:30",
-  "generated_at_ist": "30 Nov 2026, 05:53 PM IST",
+  "generated_at": "2026-11-30T20:35:08.781423+05:30",
+  "generated_at_ist": "30 Nov 2026, 08:35 PM IST",
   "index": "NIFTY 50",
   "session_date": "2026-11-30",
   "spot": 26150.55,
@@ -247,7 +247,7 @@
   },
   "option_chain": null,
   "learning": {
-    "runs": 170,
+    "runs": 171,
     "resolved": 224,
     "resolved_this_run": 0,
     "regime": "mid_vol",
