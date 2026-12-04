@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T19:29:48.777605+05:30",
-  "generated_at_ist": "04 Dec 2026, 07:29 PM IST",
+  "generated_at": "2026-12-05T00:57:30.735790+05:30",
+  "generated_at_ist": "05 Dec 2026, 12:57 AM IST",
   "index": "NIFTY 50",
   "session_date": "2026-12-04",
   "spot": 25698.9,
@@ -9,13 +9,13 @@
   "recommendation": {
     "action": "CALL",
     "bias": "CALL",
-    "confidence": 0.6817,
-    "probability_up": 0.6817,
-    "reason": "Ensemble score +0.32 calibrates to a 68% chance of an up move \u2014 high conviction.",
-    "calibration_basis": "4 resolved signals in this score band (observed 65% up)"
+    "confidence": 0.7751,
+    "probability_up": 0.7751,
+    "reason": "Ensemble score +0.38 calibrates to a 78% chance of an up move \u2014 high conviction.",
+    "calibration_basis": "5 resolved signals in this score band (observed 84% up)"
   },
   "ensemble": {
-    "score": 0.3243,
+    "score": 0.3848,
     "participation": 0.846,
     "active": 11,
     "bullish_votes": 10,
@@ -23,17 +23,17 @@
     "neutral_votes": 0,
     "agreement": 0.909,
     "contributions": {
-      "ema_trend": 0.1242,
-      "macd_momentum": -0.1351,
-      "rsi_reversion": 0.0149,
-      "donchian_breakout": 0.0677,
-      "supertrend": 0.1216,
-      "adx_di": 0.0376,
-      "bollinger": 0.0036,
-      "volatility_regime": 0.0038,
-      "price_action": 0.013,
-      "momentum_roc": 0.0697,
-      "seasonality": 0.0033
+      "ema_trend": 0.1393,
+      "macd_momentum": -0.1048,
+      "rsi_reversion": 0.0184,
+      "donchian_breakout": 0.0679,
+      "supertrend": 0.1339,
+      "adx_di": 0.039,
+      "bollinger": 0.0033,
+      "volatility_regime": 0.0035,
+      "price_action": 0.0168,
+      "momentum_roc": 0.0644,
+      "seasonality": 0.003
     }
   },
   "trade": {
@@ -43,44 +43,32 @@
     "strike": 25800.0,
     "atm_strike": 25700.0,
     "expiry": "2026-12-08",
-    "days_to_expiry": 4,
+    "days_to_expiry": 3,
     "iv_used_pct": 15.06,
-    "theoretical_premium": 123.88,
-    "delta": 0.4223,
-    "gamma": 0.000966,
-    "theta_per_day": -21.73,
-    "vega": 10.53,
-    "atm_premium": 170.32,
-    "stop_loss": 80.52,
-    "target": 204.4,
+    "theoretical_premium": 100.86,
+    "delta": 0.4045,
+    "gamma": 0.001104,
+    "theta_per_day": -24.49,
+    "vega": 9.03,
+    "atm_premium": 146.35,
+    "stop_loss": 65.56,
+    "target": 166.42,
     "lot_size": 75,
-    "suggested_lots": 0,
-    "capital_at_risk": 0.0,
-    "premium_outlay": 0.0,
-    "capital_deployed_pct": 0.0,
-    "breakeven": 25923.88,
+    "suggested_lots": 1,
+    "capital_at_risk": 2647.5,
+    "premium_outlay": 7564.5,
+    "capital_deployed_pct": 3.782,
+    "breakeven": 25900.86,
     "notes": [
-      "Theta burns about Rs 21.7 per day per unit (Rs 1,630 per lot) \u2014 this is a 4-day view, not a hold."
+      "Theta burns about Rs 24.5 per day per unit (Rs 1,837 per lot) \u2014 this is a 3-day view, not a hold."
     ]
   },
   "expiry": {
     "date": "2026-12-08",
-    "days_to_expiry": 4,
+    "days_to_expiry": 3,
     "source": "calculated"
   },
   "votes": [
-    {
-      "name": "macd_momentum",
-      "label": "MACD Momentum",
-      "score": -0.7356617975073437,
-      "confidence": 0.9356617975073438,
-      "rationale": "MACD +540.5 vs signal +598.0; histogram -57.5 and expanding \u2014 momentum is leaning down.",
-      "abstained": false,
-      "weight": 0.1779,
-      "contribution": -0.1351,
-      "hit_rate": 0.5965,
-      "sample": 20.25
-    },
     {
       "name": "ema_trend",
       "label": "EMA Trend Stack",
@@ -88,10 +76,10 @@
       "confidence": 1.0,
       "rationale": "Spot 25,699 is above the 21-EMA (25,231); 9/21/50 stack reads bullish, 21-EMA slope +0.58% over 3 sessions.",
       "abstained": false,
-      "weight": 0.1203,
-      "contribution": 0.1242,
-      "hit_rate": 0.569,
-      "sample": 26.17
+      "weight": 0.1352,
+      "contribution": 0.1393,
+      "hit_rate": 0.5819,
+      "sample": 26.38
     },
     {
       "name": "supertrend",
@@ -100,22 +88,22 @@
       "confidence": 1.0,
       "rationale": "Supertrend is bullish with the band at 24,839 (3.3% from spot).",
       "abstained": false,
-      "weight": 0.1178,
-      "contribution": 0.1216,
-      "hit_rate": 0.5686,
-      "sample": 29.14
+      "weight": 0.13,
+      "contribution": 0.1339,
+      "hit_rate": 0.5805,
+      "sample": 29.27
     },
     {
-      "name": "momentum_roc",
-      "label": "Rate of Change",
-      "score": 0.5432427983890639,
-      "confidence": 0.7432427983890639,
-      "rationale": "5-day ROC +0.36%, 20-day ROC +7.25%, price z-score +0.6.",
+      "name": "macd_momentum",
+      "label": "MACD Momentum",
+      "score": -0.7356617975073437,
+      "confidence": 0.9356617975073438,
+      "rationale": "MACD +540.5 vs signal +598.0; histogram -57.5 and expanding \u2014 momentum is leaning down.",
       "abstained": false,
-      "weight": 0.1243,
-      "contribution": 0.0697,
-      "hit_rate": 0.5698,
-      "sample": 19.6
+      "weight": 0.1383,
+      "contribution": -0.1048,
+      "hit_rate": 0.5815,
+      "sample": 20.28
     },
     {
       "name": "donchian_breakout",
@@ -124,10 +112,22 @@
       "confidence": 0.5791800918789833,
       "rationale": "Price inside the 23,696-26,151 range, 82% of the way up.",
       "abstained": false,
-      "weight": 0.1729,
-      "contribution": 0.0677,
-      "hit_rate": 0.5853,
-      "sample": 14.38
+      "weight": 0.1739,
+      "contribution": 0.0679,
+      "hit_rate": 0.5922,
+      "sample": 14.33
+    },
+    {
+      "name": "momentum_roc",
+      "label": "Rate of Change",
+      "score": 0.5432427983890639,
+      "confidence": 0.7432427983890639,
+      "rationale": "5-day ROC +0.36%, 20-day ROC +7.25%, price z-score +0.6.",
+      "abstained": false,
+      "weight": 0.1151,
+      "contribution": 0.0644,
+      "hit_rate": 0.5693,
+      "sample": 19.02
     },
     {
       "name": "adx_di",
@@ -136,10 +136,10 @@
       "confidence": 1.0,
       "rationale": "ADX 46 signals a strong trend; +DI 26 vs -DI 14 favours the upside.",
       "abstained": false,
-      "weight": 0.1276,
-      "contribution": 0.0376,
-      "hit_rate": 0.5632,
-      "sample": 11.39
+      "weight": 0.1327,
+      "contribution": 0.039,
+      "hit_rate": 0.5701,
+      "sample": 11.35
     },
     {
       "name": "rsi_reversion",
@@ -148,10 +148,10 @@
       "confidence": 0.5217688715333438,
       "rationale": "RSI(14) neutral zone at 62, mildly positive.",
       "abstained": false,
-      "weight": 0.0449,
-      "contribution": 0.0149,
-      "hit_rate": 0.5208,
-      "sample": 12.27
+      "weight": 0.0555,
+      "contribution": 0.0184,
+      "hit_rate": 0.5277,
+      "sample": 12.17
     },
     {
       "name": "price_action",
@@ -160,10 +160,10 @@
       "confidence": 0.5483308814830642,
       "rationale": "Last close finished mid-range of the day's range (70%), gap +0.11%, OBV slope negative.",
       "abstained": false,
-      "weight": 0.0362,
-      "contribution": 0.013,
-      "hit_rate": 0.5054,
-      "sample": 15.74
+      "weight": 0.0469,
+      "contribution": 0.0168,
+      "hit_rate": 0.5128,
+      "sample": 15.59
     },
     {
       "name": "volatility_regime",
@@ -172,10 +172,10 @@
       "confidence": 0.48607663463313555,
       "rationale": "India VIX 15.06: VIX fell 1.6%, at the 61th percentile.",
       "abstained": false,
-      "weight": 0.0156,
-      "contribution": 0.0038,
-      "hit_rate": 0.4542,
-      "sample": 8.99
+      "weight": 0.0145,
+      "contribution": 0.0035,
+      "hit_rate": 0.473,
+      "sample": 9.23
     },
     {
       "name": "bollinger",
@@ -184,10 +184,10 @@
       "confidence": 0.42386391966178216,
       "rationale": "Price sits at 66% of the band width.",
       "abstained": false,
-      "weight": 0.0156,
-      "contribution": 0.0036,
-      "hit_rate": 0.4866,
-      "sample": 10.57
+      "weight": 0.0145,
+      "contribution": 0.0033,
+      "hit_rate": 0.4928,
+      "sample": 10.45
     },
     {
       "name": "seasonality",
@@ -196,10 +196,10 @@
       "confidence": 0.3534347766262651,
       "rationale": "Monday has averaged +0.09% over 82 sessions of this index's own history \u2014 a mild tailwind.",
       "abstained": false,
-      "weight": 0.0156,
-      "contribution": 0.0033,
-      "hit_rate": 0.4328,
-      "sample": 5.44
+      "weight": 0.0145,
+      "contribution": 0.003,
+      "hit_rate": 0.4272,
+      "sample": 5.45
     },
     {
       "name": "oi_pcr",
@@ -208,7 +208,7 @@
       "confidence": 0.0,
       "rationale": "NSE option chain unavailable this run",
       "abstained": true,
-      "weight": 0.0156,
+      "weight": 0.0145,
       "contribution": 0.0,
       "hit_rate": 0.5,
       "sample": 0.0
@@ -220,7 +220,7 @@
       "confidence": 0.0,
       "rationale": "NSE option chain unavailable this run",
       "abstained": true,
-      "weight": 0.0156,
+      "weight": 0.0145,
       "contribution": 0.0,
       "hit_rate": 0.5,
       "sample": 0.0
@@ -238,101 +238,101 @@
   },
   "option_chain": null,
   "learning": {
-    "runs": 181,
-    "resolved": 227,
-    "resolved_this_run": 0,
+    "runs": 182,
+    "resolved": 228,
+    "resolved_this_run": 1,
     "regime": "mid_vol",
     "strategy_stats": {
       "ema_trend": {
-        "weight": 0.1203,
-        "hit_rate": 0.569,
-        "raw_hit_rate": 0.5848,
-        "sample": 26.17,
-        "avg_pnl_pct": 49.51,
-        "regime_sample": 24.4
+        "weight": 0.1352,
+        "hit_rate": 0.5819,
+        "raw_hit_rate": 0.6006,
+        "sample": 26.38,
+        "avg_pnl_pct": 47.74,
+        "regime_sample": 24.67
       },
       "macd_momentum": {
-        "weight": 0.1779,
-        "hit_rate": 0.5965,
-        "raw_hit_rate": 0.6252,
-        "sample": 20.25,
-        "avg_pnl_pct": 47.15,
-        "regime_sample": 19.98
+        "weight": 0.1383,
+        "hit_rate": 0.5815,
+        "raw_hit_rate": 0.6056,
+        "sample": 20.28,
+        "avg_pnl_pct": 45.56,
+        "regime_sample": 20.02
       },
       "rsi_reversion": {
-        "weight": 0.0449,
-        "hit_rate": 0.5208,
-        "raw_hit_rate": 0.531,
-        "sample": 12.27,
-        "avg_pnl_pct": 22.65,
-        "regime_sample": 11.7
+        "weight": 0.0555,
+        "hit_rate": 0.5277,
+        "raw_hit_rate": 0.5414,
+        "sample": 12.17,
+        "avg_pnl_pct": 21.76,
+        "regime_sample": 11.62
       },
       "donchian_breakout": {
-        "weight": 0.1729,
-        "hit_rate": 0.5853,
-        "raw_hit_rate": 0.6208,
-        "sample": 14.38,
-        "avg_pnl_pct": 53.75,
-        "regime_sample": 13.72
+        "weight": 0.1739,
+        "hit_rate": 0.5922,
+        "raw_hit_rate": 0.6308,
+        "sample": 14.33,
+        "avg_pnl_pct": 51.76,
+        "regime_sample": 13.68
       },
       "supertrend": {
-        "weight": 0.1178,
-        "hit_rate": 0.5686,
-        "raw_hit_rate": 0.5827,
-        "sample": 29.14,
-        "avg_pnl_pct": 47.87,
-        "regime_sample": 28.55
+        "weight": 0.13,
+        "hit_rate": 0.5805,
+        "raw_hit_rate": 0.597,
+        "sample": 29.27,
+        "avg_pnl_pct": 46.16,
+        "regime_sample": 28.7
       },
       "adx_di": {
-        "weight": 0.1276,
-        "hit_rate": 0.5632,
-        "raw_hit_rate": 0.5965,
-        "sample": 11.39,
-        "avg_pnl_pct": 52.11,
-        "regime_sample": 10.69
+        "weight": 0.1327,
+        "hit_rate": 0.5701,
+        "raw_hit_rate": 0.6072,
+        "sample": 11.35,
+        "avg_pnl_pct": 50.11,
+        "regime_sample": 10.67
       },
       "bollinger": {
-        "weight": 0.0156,
-        "hit_rate": 0.4866,
-        "raw_hit_rate": 0.479,
-        "sample": 10.57,
-        "avg_pnl_pct": 32.84,
-        "regime_sample": 10.39
+        "weight": 0.0145,
+        "hit_rate": 0.4928,
+        "raw_hit_rate": 0.4887,
+        "sample": 10.45,
+        "avg_pnl_pct": 31.58,
+        "regime_sample": 10.28
       },
       "volatility_regime": {
-        "weight": 0.0156,
-        "hit_rate": 0.4542,
-        "raw_hit_rate": 0.4236,
-        "sample": 8.99,
-        "avg_pnl_pct": 25.06,
-        "regime_sample": 9.05
+        "weight": 0.0145,
+        "hit_rate": 0.473,
+        "raw_hit_rate": 0.4554,
+        "sample": 9.23,
+        "avg_pnl_pct": 23.96,
+        "regime_sample": 9.29
       },
       "price_action": {
-        "weight": 0.0362,
-        "hit_rate": 0.5054,
-        "raw_hit_rate": 0.5074,
-        "sample": 15.74,
-        "avg_pnl_pct": 22.9,
-        "regime_sample": 15.53
+        "weight": 0.0469,
+        "hit_rate": 0.5128,
+        "raw_hit_rate": 0.5177,
+        "sample": 15.59,
+        "avg_pnl_pct": 22.0,
+        "regime_sample": 15.39
       },
       "momentum_roc": {
-        "weight": 0.1243,
-        "hit_rate": 0.5698,
+        "weight": 0.1151,
+        "hit_rate": 0.5693,
         "raw_hit_rate": 0.5911,
-        "sample": 19.6,
+        "sample": 19.02,
         "avg_pnl_pct": 49.74,
-        "regime_sample": 19.05
+        "regime_sample": 18.48
       },
       "seasonality": {
-        "weight": 0.0156,
-        "hit_rate": 0.4328,
-        "raw_hit_rate": 0.3586,
-        "sample": 5.44,
-        "avg_pnl_pct": 9.51,
-        "regime_sample": 5.34
+        "weight": 0.0145,
+        "hit_rate": 0.4272,
+        "raw_hit_rate": 0.347,
+        "sample": 5.45,
+        "avg_pnl_pct": 9.18,
+        "regime_sample": 5.36
       },
       "oi_pcr": {
-        "weight": 0.0156,
+        "weight": 0.0145,
         "hit_rate": 0.5,
         "raw_hit_rate": null,
         "sample": 0.0,
@@ -340,7 +340,7 @@
         "regime_sample": 0.0
       },
       "max_pain": {
-        "weight": 0.0156,
+        "weight": 0.0145,
         "hit_rate": 0.5,
         "raw_hit_rate": null,
         "sample": 0.0,
@@ -353,18 +353,18 @@
   },
   "performance": {
     "total_signals": 229,
-    "resolved": 227,
-    "scored": 192,
-    "pending": 2,
-    "accuracy_all": 52.08,
+    "resolved": 228,
+    "scored": 193,
+    "pending": 1,
+    "accuracy_all": 52.33,
     "accuracy_last_20": 75.0,
     "accuracy_last_50": 62.0,
-    "accuracy_traded_only": 50.34,
-    "current_streak": 0,
+    "accuracy_traded_only": 50.68,
+    "current_streak": 1,
     "best_streak": 8,
-    "trades_simulated": 147,
-    "win_rate_pct": 44.22,
-    "avg_trade_pnl_pct": 12.87,
+    "trades_simulated": 148,
+    "win_rate_pct": 43.92,
+    "avg_trade_pnl_pct": 12.76,
     "avg_account_return_pct": -0.063,
     "cumulative_pnl_pct": -12.85,
     "max_drawdown_pct": -38.14,
@@ -375,9 +375,9 @@
         "accuracy": 53.23
       },
       "mid_vol": {
-        "n": 112,
-        "hits": 60,
-        "accuracy": 53.57
+        "n": 113,
+        "hits": 61,
+        "accuracy": 53.98
       },
       "high_vol": {
         "n": 18,
@@ -392,9 +392,9 @@
         "accuracy": 57.78
       },
       "CALL": {
-        "n": 72,
-        "hits": 36,
-        "accuracy": 50.0
+        "n": 73,
+        "hits": 37,
+        "accuracy": 50.68
       },
       "PUT": {
         "n": 75,
@@ -403,13 +403,6 @@
       }
     },
     "equity_curve": [
-      {
-        "date": "2026-02-20",
-        "pnl_pct": -55.8,
-        "capital_deployed_pct": 3.48,
-        "account_return_pct": -1.941,
-        "cumulative_pct": -4.06
-      },
       {
         "date": "2026-02-23",
         "pnl_pct": 43.08,
@@ -1242,11 +1235,18 @@
         "capital_deployed_pct": 0.0,
         "account_return_pct": -0.0,
         "cumulative_pct": -12.85
+      },
+      {
+        "date": "2026-12-04",
+        "pnl_pct": -3.03,
+        "capital_deployed_pct": 0.0,
+        "account_return_pct": -0.0,
+        "cumulative_pct": -12.85
       }
     ]
   },
   "storage": {
-    "archived_this_run": 0,
+    "archived_this_run": 1,
     "total_archived": 229,
     "csv": "data/signals.csv",
     "note": "Every signal is appended to a permanent month-by-month archive in the repository and exported as CSV. The rolling JSON files are trimmed for page weight; the archive and CSV are not."
@@ -1262,6 +1262,7 @@
     "option_chain_available": false,
     "notes": [
       "nse option chain http 404",
+      "resolved 1 prediction(s) and updated the model",
       "LLM panel off: LLM_API_KEY not set (set it as a repo secret to enable)"
     ]
   },
