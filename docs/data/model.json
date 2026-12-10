@@ -1,99 +1,99 @@
 {
-  "runs": 190,
-  "resolved": 230,
-  "updated_at": "2026-12-09T15:32:19.156978+00:00",
+  "runs": 191,
+  "resolved": 231,
+  "updated_at": "2026-12-09T17:45:30.041442+00:00",
   "regime": "mid_vol",
   "strategy_stats": {
     "ema_trend": {
-      "weight": 0.1447,
-      "hit_rate": 0.5938,
+      "weight": 0.145,
+      "hit_rate": 0.5932,
       "raw_hit_rate": 0.6156,
-      "sample": 25.79,
+      "sample": 25.02,
       "avg_pnl_pct": 49.16,
-      "regime_sample": 24.18
+      "regime_sample": 23.46
     },
     "macd_momentum": {
-      "weight": 0.0994,
-      "hit_rate": 0.5643,
+      "weight": 0.0995,
+      "hit_rate": 0.5638,
       "raw_hit_rate": 0.5838,
-      "sample": 19.8,
+      "sample": 19.2,
       "avg_pnl_pct": 44.04,
-      "regime_sample": 19.55
+      "regime_sample": 18.96
     },
     "rsi_reversion": {
-      "weight": 0.0654,
-      "hit_rate": 0.5355,
+      "weight": 0.0653,
+      "hit_rate": 0.5351,
       "raw_hit_rate": 0.5536,
-      "sample": 11.77,
+      "sample": 11.41,
       "avg_pnl_pct": 24.13,
-      "regime_sample": 11.25
+      "regime_sample": 10.91
     },
     "donchian_breakout": {
-      "weight": 0.1714,
-      "hit_rate": 0.5981,
+      "weight": 0.1712,
+      "hit_rate": 0.5972,
       "raw_hit_rate": 0.6406,
-      "sample": 13.85,
+      "sample": 13.43,
       "avg_pnl_pct": 53.1,
-      "regime_sample": 13.24
+      "regime_sample": 12.85
     },
     "supertrend": {
-      "weight": 0.1376,
-      "hit_rate": 0.5914,
+      "weight": 0.1379,
+      "hit_rate": 0.591,
       "raw_hit_rate": 0.6107,
-      "sample": 28.51,
+      "sample": 27.65,
       "avg_pnl_pct": 47.63,
-      "regime_sample": 27.97
+      "regime_sample": 27.13
     },
     "adx_di": {
-      "weight": 0.1334,
-      "hit_rate": 0.5757,
+      "weight": 0.1331,
+      "hit_rate": 0.5749,
       "raw_hit_rate": 0.6171,
-      "sample": 10.95,
+      "sample": 10.62,
       "avg_pnl_pct": 51.56,
-      "regime_sample": 10.32
+      "regime_sample": 10.01
     },
     "bollinger": {
-      "weight": 0.0184,
+      "weight": 0.0183,
       "hit_rate": 0.4999,
       "raw_hit_rate": 0.4998,
-      "sample": 10.05,
+      "sample": 9.75,
       "avg_pnl_pct": 33.62,
-      "regime_sample": 9.89
+      "regime_sample": 9.59
     },
     "volatility_regime": {
-      "weight": 0.0133,
-      "hit_rate": 0.4817,
+      "weight": 0.0134,
+      "hit_rate": 0.4819,
       "raw_hit_rate": 0.4694,
-      "sample": 8.91,
+      "sample": 8.64,
       "avg_pnl_pct": 26.53,
-      "regime_sample": 8.97
+      "regime_sample": 8.7
     },
     "price_action": {
-      "weight": 0.0557,
-      "hit_rate": 0.5204,
+      "weight": 0.0555,
+      "hit_rate": 0.5202,
       "raw_hit_rate": 0.5285,
-      "sample": 15.01,
+      "sample": 14.56,
       "avg_pnl_pct": 24.36,
-      "regime_sample": 14.82
+      "regime_sample": 14.37
     },
     "momentum_roc": {
-      "weight": 0.1208,
-      "hit_rate": 0.5776,
+      "weight": 0.1209,
+      "hit_rate": 0.577,
       "raw_hit_rate": 0.6028,
-      "sample": 18.42,
+      "sample": 17.87,
       "avg_pnl_pct": 51.18,
-      "regime_sample": 17.92
+      "regime_sample": 17.38
     },
     "seasonality": {
-      "weight": 0.0133,
-      "hit_rate": 0.4394,
+      "weight": 0.0134,
+      "hit_rate": 0.4404,
       "raw_hit_rate": 0.3712,
-      "sample": 5.33,
+      "sample": 5.17,
       "avg_pnl_pct": 11.98,
-      "regime_sample": 5.24
+      "regime_sample": 5.08
     },
     "oi_pcr": {
-      "weight": 0.0133,
+      "weight": 0.0134,
       "hit_rate": 0.5,
       "raw_hit_rate": null,
       "sample": 0.0,
@@ -101,7 +101,7 @@
       "regime_sample": 0.0
     },
     "max_pain": {
-      "weight": 0.0133,
+      "weight": 0.0134,
       "hit_rate": 0.5,
       "raw_hit_rate": null,
       "sample": 0.0,
