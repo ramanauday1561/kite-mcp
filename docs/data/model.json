@@ -1,99 +1,99 @@
 {
-  "runs": 192,
-  "resolved": 231,
-  "updated_at": "2026-12-10T01:07:21.205033+00:00",
+  "runs": 193,
+  "resolved": 232,
+  "updated_at": "2026-12-10T17:19:32.651981+00:00",
   "regime": "mid_vol",
   "strategy_stats": {
     "ema_trend": {
-      "weight": 0.145,
-      "hit_rate": 0.5932,
-      "raw_hit_rate": 0.6156,
-      "sample": 25.02,
-      "avg_pnl_pct": 49.16,
-      "regime_sample": 23.46
+      "weight": 0.1344,
+      "hit_rate": 0.5737,
+      "raw_hit_rate": 0.5912,
+      "sample": 25.27,
+      "avg_pnl_pct": 47.42,
+      "regime_sample": 23.76
     },
     "macd_momentum": {
-      "weight": 0.0995,
-      "hit_rate": 0.5638,
-      "raw_hit_rate": 0.5838,
-      "sample": 19.2,
-      "avg_pnl_pct": 44.04,
-      "regime_sample": 18.96
+      "weight": 0.1437,
+      "hit_rate": 0.5761,
+      "raw_hit_rate": 0.5996,
+      "sample": 19.36,
+      "avg_pnl_pct": 40.02,
+      "regime_sample": 19.13
     },
     "rsi_reversion": {
-      "weight": 0.0653,
-      "hit_rate": 0.5351,
-      "raw_hit_rate": 0.5536,
-      "sample": 11.41,
-      "avg_pnl_pct": 24.13,
-      "regime_sample": 10.91
+      "weight": 0.0505,
+      "hit_rate": 0.5227,
+      "raw_hit_rate": 0.5345,
+      "sample": 11.46,
+      "avg_pnl_pct": 23.24,
+      "regime_sample": 10.98
     },
     "donchian_breakout": {
-      "weight": 0.1712,
-      "hit_rate": 0.5972,
-      "raw_hit_rate": 0.6406,
-      "sample": 13.43,
-      "avg_pnl_pct": 53.1,
-      "regime_sample": 12.85
+      "weight": 0.1745,
+      "hit_rate": 0.5831,
+      "raw_hit_rate": 0.6202,
+      "sample": 13.46,
+      "avg_pnl_pct": 51.14,
+      "regime_sample": 12.89
     },
     "supertrend": {
-      "weight": 0.1379,
-      "hit_rate": 0.591,
-      "raw_hit_rate": 0.6107,
-      "sample": 27.65,
-      "avg_pnl_pct": 47.63,
-      "regime_sample": 27.13
+      "weight": 0.1308,
+      "hit_rate": 0.573,
+      "raw_hit_rate": 0.5887,
+      "sample": 27.82,
+      "avg_pnl_pct": 45.95,
+      "regime_sample": 27.32
     },
     "adx_di": {
-      "weight": 0.1331,
-      "hit_rate": 0.5749,
-      "raw_hit_rate": 0.6171,
-      "sample": 10.62,
-      "avg_pnl_pct": 51.56,
-      "regime_sample": 10.01
+      "weight": 0.1283,
+      "hit_rate": 0.5611,
+      "raw_hit_rate": 0.5955,
+      "sample": 10.68,
+      "avg_pnl_pct": 49.59,
+      "regime_sample": 10.08
     },
     "bollinger": {
-      "weight": 0.0183,
-      "hit_rate": 0.4999,
-      "raw_hit_rate": 0.4998,
-      "sample": 9.75,
-      "avg_pnl_pct": 33.62,
-      "regime_sample": 9.59
+      "weight": 0.016,
+      "hit_rate": 0.4869,
+      "raw_hit_rate": 0.479,
+      "sample": 9.87,
+      "avg_pnl_pct": 32.38,
+      "regime_sample": 9.71
     },
     "volatility_regime": {
-      "weight": 0.0134,
-      "hit_rate": 0.4819,
-      "raw_hit_rate": 0.4694,
-      "sample": 8.64,
-      "avg_pnl_pct": 26.53,
-      "regime_sample": 8.7
+      "weight": 0.016,
+      "hit_rate": 0.4789,
+      "raw_hit_rate": 0.4639,
+      "sample": 8.48,
+      "avg_pnl_pct": 25.45,
+      "regime_sample": 8.54
     },
     "price_action": {
-      "weight": 0.0555,
-      "hit_rate": 0.5202,
-      "raw_hit_rate": 0.5285,
-      "sample": 14.56,
-      "avg_pnl_pct": 24.36,
-      "regime_sample": 14.37
+      "weight": 0.0558,
+      "hit_rate": 0.5153,
+      "raw_hit_rate": 0.5217,
+      "sample": 14.31,
+      "avg_pnl_pct": 23.47,
+      "regime_sample": 14.13
     },
     "momentum_roc": {
-      "weight": 0.1209,
-      "hit_rate": 0.577,
-      "raw_hit_rate": 0.6028,
-      "sample": 17.87,
-      "avg_pnl_pct": 51.18,
-      "regime_sample": 17.38
+      "weight": 0.1019,
+      "hit_rate": 0.556,
+      "raw_hit_rate": 0.5744,
+      "sample": 18.19,
+      "avg_pnl_pct": 49.26,
+      "regime_sample": 17.71
     },
     "seasonality": {
-      "weight": 0.0134,
-      "hit_rate": 0.4404,
-      "raw_hit_rate": 0.3712,
-      "sample": 5.17,
-      "avg_pnl_pct": 11.98,
-      "regime_sample": 5.08
+      "weight": 0.016,
+      "hit_rate": 0.4461,
+      "raw_hit_rate": 0.3827,
+      "sample": 5.1,
+      "avg_pnl_pct": 9.01,
+      "regime_sample": 5.02
     },
     "oi_pcr": {
-      "weight": 0.0134,
+      "weight": 0.016,
       "hit_rate": 0.5,
       "raw_hit_rate": null,
       "sample": 0.0,
@@ -101,7 +101,7 @@
       "regime_sample": 0.0
     },
     "max_pain": {
-      "weight": 0.0134,
+      "weight": 0.016,
       "hit_rate": 0.5,
       "raw_hit_rate": null,
       "sample": 0.0,
@@ -111,63 +111,63 @@
   },
   "calibration": {
     "-1": {
-      "n": 3.3187315597106823,
-      "up": 0.7858650483711259
+      "n": 3.219169612919362,
+      "up": 0.7622890969199921
     },
     "-2": {
-      "n": 1.3878928227157783,
-      "up": 0.8565966206752377
+      "n": 1.346256038034305,
+      "up": 0.8308987220549805
     },
     "-3": {
-      "n": 2.7626306513741823,
-      "up": 1.2009820536562248
+      "n": 2.679751731832957,
+      "up": 1.164952592046538
     },
     "-4": {
-      "n": 1.0921775371739868,
-      "up": 0.7127502924159684
+      "n": 1.0594122110587672,
+      "up": 0.6913677836434894
     },
     "-5": {
-      "n": 2.2063333648694137,
-      "up": 0.9701729721453523
+      "n": 2.140143363923331,
+      "up": 0.9410677829809917
     },
     "-6": {
-      "n": 1.0600544133195942,
-      "up": 0.8670027044145827
+      "n": 1.0282527809200064,
+      "up": 0.8409926232821452
     },
     "0": {
-      "n": 1.445221402817758,
-      "up": 0.3604256272321741
+      "n": 1.401864760733225,
+      "up": 0.34961285841520884
     },
     "1": {
-      "n": 1.3072411121212848,
-      "up": 1.1049625772337428
+      "n": 1.2680238787576463,
+      "up": 1.0718136999167305
     },
     "2": {
-      "n": 0.6829091911594081,
-      "up": 0.41734598442610255
+      "n": 0.6624219154246258,
+      "up": 0.4048256048933195
     },
     "3": {
-      "n": 4.030526142695375,
-      "up": 2.865858677314092
+      "n": 3.9096103584145134,
+      "up": 2.7798829169946693
     },
     "4": {
-      "n": 1.8527198803665776,
-      "up": 1.747856238135765
+      "n": 1.7971382839555803,
+      "up": 1.695420550991692
     },
     "5": {
-      "n": 4.920137013769485,
-      "up": 4.579823648875819
+      "n": 5.7725329033564,
+      "up": 4.442428939409544
     },
     "6": {
-      "n": 0.056780280640301106,
+      "n": 0.055076872221092074,
       "up": 0.0
     },
     "7": {
-      "n": 5.367631827153267,
-      "up": 3.0516211492212135
+      "n": 5.206602872338669,
+      "up": 2.960072514744577
     },
     "8": {
-      "n": 1.7518572576050386,
+      "n": 1.6993015398768874,
       "up": 0.0
     }
   }
