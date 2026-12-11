@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T00:12:29.656566+05:30",
-  "generated_at_ist": "12 Dec 2026, 12:12 AM IST",
+  "generated_at": "2026-12-12T02:07:04.268609+05:30",
+  "generated_at_ist": "12 Dec 2026, 02:07 AM IST",
   "index": "NIFTY 50",
   "session_date": "2026-12-11",
   "spot": 25652.45,
@@ -238,9 +238,9 @@
   },
   "option_chain": null,
   "learning": {
-    "runs": 195,
+    "runs": 196,
     "resolved": 233,
-    "resolved_this_run": 1,
+    "resolved_this_run": 0,
     "regime": "mid_vol",
     "strategy_stats": {
       "ema_trend": {
@@ -1246,7 +1246,7 @@
     ]
   },
   "storage": {
-    "archived_this_run": 1,
+    "archived_this_run": 0,
     "total_archived": 234,
     "csv": "data/signals.csv",
     "note": "Every signal is appended to a permanent month-by-month archive in the repository and exported as CSV. The rolling JSON files are trimmed for page weight; the archive and CSV are not."
@@ -1262,7 +1262,6 @@
     "option_chain_available": false,
     "notes": [
       "nse option chain http 404",
-      "resolved 1 prediction(s) and updated the model",
       "LLM panel off: LLM_API_KEY not set (set it as a repo secret to enable)"
     ]
   },
