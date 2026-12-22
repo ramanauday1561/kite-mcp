@@ -1,7 +1,7 @@
 {
-  "runs": 215,
+  "runs": 216,
   "resolved": 239,
-  "updated_at": "2026-12-21T11:38:34.223279+00:00",
+  "updated_at": "2026-12-21T19:57:38.412702+00:00",
   "regime": "mid_vol",
   "strategy_stats": {
     "ema_trend": {
